@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="bg1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1f1123"/>
+      <stop offset="100%" stop-color="#3a1f38"/>
+    </linearGradient>
+    <linearGradient id="accent1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#a56b9b"/>
+      <stop offset="100%" stop-color="#714b67"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg1)"/>
+  <g opacity="0.08" stroke="#c084bd" stroke-width="1">
+    <line x1="0" y1="90" x2="800" y2="90"/>
+    <line x1="0" y1="180" x2="800" y2="180"/>
+    <line x1="0" y1="270" x2="800" y2="270"/>
+    <line x1="0" y1="360" x2="800" y2="360"/>
+    <line x1="100" y1="0" x2="100" y2="450"/>
+    <line x1="300" y1="0" x2="300" y2="450"/>
+    <line x1="500" y1="0" x2="500" y2="450"/>
+    <line x1="700" y1="0" x2="700" y2="450"/>
+  </g>
+  <g transform="translate(80,150)" fill="none" stroke="url(#accent1)" stroke-width="6" stroke-linecap="round">
+    <rect x="-22" y="24" width="44" height="44" rx="8" fill="#1f1123" stroke="url(#accent1)"/>
+    <line x1="44" y1="46" x2="150" y2="46"/>
+    <rect x="150" y="24" width="44" height="44" rx="8" fill="#1f1123" stroke="url(#accent1)"/>
+    <line x1="216" y1="46" x2="322" y2="46"/>
+    <rect x="322" y="24" width="44" height="44" rx="8" fill="#1f1123" stroke="url(#accent1)"/>
+    <line x1="82" y1="90" x2="82" y2="140"/>
+    <rect x="60" y="140" width="44" height="44" rx="8" fill="#1f1123" stroke="url(#accent1)"/>
+    <line x1="344" y1="90" x2="344" y2="140"/>
+    <rect x="322" y="140" width="44" height="44" rx="8" fill="#1f1123" stroke="url(#accent1)"/>
+    <path d="M356 46 L378 46 L358 36 M358 56 L378 46" fill="none" stroke="url(#accent1)"/>
+  </g>
+  <text x="60" y="330" font-family="Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#f1e6ef">Power Equipment</text>
+  <text x="60" y="368" font-family="Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#c084bd">Manufacturing ERP</text>
+  <text x="60" y="404" font-family="Segoe UI, Arial, sans-serif" font-size="17" fill="#a892a5">Odoo &#8226; Python &#8226; XML &#8226; PostgreSQL</text>
+</svg>
